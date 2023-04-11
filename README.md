@@ -30,3 +30,8 @@ This research is conducted as part of the ISoLATE project (CS.016) funded by NWO
 
 ## Thanks 
 The author would like to thank our industry partners Coteq netbeheer and Smart State Technology for their insights and looking forward to further collaboration to conduct real life test cases. The author would like to thank Piet Björn Adick, Hassan Alamou, Rasim Gürkam Almaz, Lisa Angold, Ben Brooksnieder, Tom Deuschle, Daniel Krug, Gelieza Kötterheinrich, Linus Lehbrink, Justus Pancke and Jan Speckamp for their work on implementing parts of the Mosaik simulation, the attack tool and the IDS as part of their Bachelor and Master in Computer Science at the Westfälische Wilhelms-Universität, Germany.
+
+## Authors and Citation 
+The theoretical foundations and background of the repository are described in: 
+
+Verena Menzel (v.m.menzel@utwente.nl), Kai Oliver Großhanten (kai.grosshanten@hotmail.de) and Anne Remke (anne.remke@uni-muenster.de) "Evaluating a process-aware IDS for smart grids on distributed hardware", tba, 2023.
