@@ -34,4 +34,4 @@ The author would like to thank our industry partners Coteq netbeheer and Smart S
 ## Authors and Citation 
 The theoretical foundations and background of the repository are described in: 
 
-Verena Menzel (v.m.menzel@utwente.nl), Kai Oliver Großhanten (kai.grosshanten@hotmail.de) and Anne Remke (anne.remke@uni-muenster.de) "Evaluating a process-aware IDS for smart grids on distributed hardware", tba, 2023.
+V. Menzel, K. O. GroBhanten and A. Remke, "Evaluating a Process-Aware IDS for Smart Grids on Distributed Hardware," 2023 IEEE International Conference on Cyber Security and Resilience (CSR), Venice, Italy, 2023, pp. 418-425, doi: 10.1109/CSR57506.2023.10224985.
